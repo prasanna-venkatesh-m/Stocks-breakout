@@ -1,0 +1,42 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy>=2.0.30
+alembic>=1.13.1
+
+# ── Validation / Settings ─────────────────────────────────────────────────────
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+
+# ── Scheduler ─────────────────────────────────────────────────────────────────
+apscheduler>=3.10.4
+
+# ── Data processing ───────────────────────────────────────────────────────────
+pandas>=2.0.0
+openpyxl>=3.1.2
+openchart==0.2.0
+
+# ── Google Drive ──────────────────────────────────────────────────────────────
+google-api-python-client>=2.100.0
+google-auth>=2.20.0
+google-auth-oauthlib>=1.1.0
+
+# ── HTTP / Notifications ──────────────────────────────────────────────────────
+httpx>=0.27.0
+aiohttp>=3.10.0
+python-telegram-bot>=21.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+pytz>=2024.1
+requests>=2.31.0
+aiofiles>=23.2.1
+
+# ── Fyers API v3 dependencies (installed --no-deps to skip aiohttp==3.9.3 pin)
+# fyers-apiv3        → installed via install.ps1 / install.sh with --no-deps
+# aws-lambda-powertools + jmespath → fyers logger dependencies
+aws-lambda-powertools
+jmespath
